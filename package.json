@@ -1,0 +1,33 @@
+{
+  "name": "json-formatter-tool",
+  "version": "1.0.0",
+  "description": "A web-based JSON formatter and validator tool",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "keywords": [
+    "json",
+    "formatter",
+    "validator",
+    "web-tool",
+    "nodejs"
+  ],
+  "author": "Harsha",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "jest": "^29.7.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
